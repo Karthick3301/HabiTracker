@@ -138,7 +138,7 @@ export default function Calendar() {
                 <button
                   key={dateStr}
                   onClick={() => setSelectedDate(dateStr)}
-                  className={`flex h-16 flex-col items-center justify-between rounded-lg border p-1.5 text-left transition sm:h-20 sm:p-2 ${
+                  className={`flex h-14 flex-col items-center justify-between rounded-lg border p-1 text-left transition sm:h-20 sm:p-2 ${
                     isSelected
                       ? "border-indigo-600 bg-indigo-50 dark:border-indigo-400 dark:bg-indigo-950/60"
                       : "border-slate-200 hover:bg-slate-50 dark:border-slate-800 dark:hover:bg-slate-800/60"
@@ -155,7 +155,7 @@ export default function Calendar() {
                   </span>
 
                   {count > 0 && (
-                    <span className="rounded-full bg-emerald-100 px-2 py-0.5 text-[11px] font-semibold text-emerald-700 dark:bg-emerald-900/50 dark:text-emerald-300">
+                    <span className="rounded-full bg-emerald-100 px-1.5 py-0.5 text-[10px] font-semibold text-emerald-700 dark:bg-emerald-900/50 dark:text-emerald-300 sm:px-2 sm:text-[11px]">
                       {count} ✓
                     </span>
                   )}

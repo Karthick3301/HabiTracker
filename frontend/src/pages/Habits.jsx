@@ -128,7 +128,7 @@ export default function Habits() {
   const yesterdayIST = getYesterdayIST();
 
   return (
-    <div className="mx-auto max-w-3xl space-y-6">
+    <div className="mx-auto max-w-4xl space-y-6">
       <div>
         <h1 className="text-2xl font-bold text-slate-900 dark:text-white">Habits</h1>
         <p className="text-sm text-slate-600 dark:text-slate-400">
@@ -266,9 +266,9 @@ export default function Habits() {
                 </div>
               ) : (
                 <div className="flex flex-col justify-between gap-3 sm:flex-row sm:items-center">
-                  <div>
+                  <div className="min-w-0 flex-1">
                     <div className="flex flex-wrap items-center gap-2">
-                      <h3 className="font-semibold text-slate-900 dark:text-white">{habit.title}</h3>
+                      <h3 className="break-words font-semibold text-slate-900 dark:text-white">{habit.title}</h3>
                       <span className="rounded-full bg-indigo-50 px-2 py-0.5 text-xs font-medium capitalize text-indigo-700 dark:bg-indigo-950 dark:text-indigo-300">
                         {habit.frequency}
                       </span>

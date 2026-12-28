@@ -172,7 +172,7 @@ export default function Friends() {
                     <td className="py-2.5 pr-3 text-slate-600 dark:text-slate-400">
                       {entry.best_habit_title || "No shared daily habits"}
                     </td>
-                    <td className="py-2.5 text-right font-semibold text-indigo-600 dark:text-indigo-400">
+                    <td className="whitespace-nowrap py-2.5 text-right font-semibold text-indigo-600 dark:text-indigo-400">
                       🔥 {entry.highest_current_streak}
                     </td>
                   </tr>
@@ -202,7 +202,7 @@ export default function Friends() {
                 {overview.incoming_requests.map((req) => (
                   <li
                     key={req.friendship_id}
-                    className="flex items-center justify-between rounded-lg border border-slate-100 p-2.5 dark:border-slate-800"
+                    className="flex flex-wrap items-center justify-between gap-2 rounded-lg border border-slate-100 p-2.5 dark:border-slate-800"
                   >
                     <span className="text-sm font-medium text-slate-900 dark:text-white">
                       @{req.username}
@@ -238,7 +238,7 @@ export default function Friends() {
                 {overview.outgoing_requests.map((req) => (
                   <li
                     key={req.friendship_id}
-                    className="flex items-center justify-between rounded-lg border border-slate-100 p-2.5 dark:border-slate-800"
+                    className="flex flex-wrap items-center justify-between gap-2 rounded-lg border border-slate-100 p-2.5 dark:border-slate-800"
                   >
                     <span className="text-sm text-slate-700 dark:text-slate-300">
                       @{req.username} (pending)
@@ -271,7 +271,7 @@ export default function Friends() {
               {overview.friends.map((f) => (
                 <li
                   key={f.friendship_id}
-                  className="flex items-center justify-between rounded-lg border border-slate-100 p-2.5 dark:border-slate-800"
+                  className="flex flex-wrap items-center justify-between gap-2 rounded-lg border border-slate-100 p-2.5 dark:border-slate-800"
                 >
                   <span className="text-sm font-medium text-slate-900 dark:text-white">
                     @{f.username}

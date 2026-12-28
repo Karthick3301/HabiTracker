@@ -123,8 +123,8 @@ export default function Dashboard() {
                   key={habit.id}
                   className="flex items-center justify-between gap-3 rounded-lg border border-slate-100 p-3 dark:border-slate-800"
                 >
-                  <div>
-                    <p className="text-sm font-medium text-slate-900 dark:text-white">{habit.title}</p>
+                  <div className="min-w-0 flex-1">
+                    <p className="truncate text-sm font-medium text-slate-900 dark:text-white">{habit.title}</p>
                     <p className="text-xs text-slate-500 dark:text-slate-400">
                       {habit.frequency} · 🔥 {habit.current_streak} streak · {habit.completion_rate_30d}% (30d)
                     </p>
